@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_splash">
+    <fragment
+        android:id="@+id/navigation_splash"
+        android:name="senati.edu.pe.cavoshux.ui.Splash"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" >
+        <action
+            android:id="@+id/action_navigation_splash_to_navigation_login"
+            app:destination="@id/navigation_login" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_login"
+        android:name="senati.edu.pe.cavoshux.ui.Login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_navigation_login_to_navigation_inicio"
+            app:destination="@id/navigation_inicio" />
+        <action
+            android:id="@+id/action_navigation_login_to_navigation_registrar"
+            app:destination="@id/navigation_registrar" />
+        <action
+            android:id="@+id/action_navigation_login_to_olvidaste"
+            app:destination="@id/navigation_olvidaste" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_registrar"
+        android:name="senati.edu.pe.cavoshux.ui.Registrar"
+        android:label="fragment_registrar"
+        tools:layout="@layout/fragment_registrar" >
+        <action
+            android:id="@+id/action_navigation_registrar_to_navigation_verificar2"
+            app:destination="@id/navigation_verificar" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_verificar"
+        android:name="senati.edu.pe.cavoshux.ui.Verificar"
+        android:label="fragment_verificar"
+        tools:layout="@layout/fragment_verificar" >
+        <action
+            android:id="@+id/action_navigation_verificar_to_navigation_inicio"
+            app:destination="@id/navigation_inicio" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_favoritos"
+        android:name="senati.edu.pe.cavoshux.ui.Favoritos"
+        android:label="fragment_favoritos"
+        tools:layout="@layout/fragment_favoritos" />
+    <fragment
+        android:id="@+id/navigation_inicio"
+        android:name="senati.edu.pe.cavoshux.ui.Inicio"
+        android:label="fragment_inicio"
+        tools:layout="@layout/fragment_inicio" >
+        <action
+            android:id="@+id/action_navigation_inicio_to_menu"
+            app:destination="@id/navigation_menu" />
+        <action
+            android:id="@+id/action_navigation_inicio_to_navigation_favoritos"
+            app:destination="@id/navigation_favoritos" />
+        <action
+            android:id="@+id/action_navigation_inicio_to_navigation_carrito"
+            app:destination="@id/navigation_carrito" />
+        <action
+            android:id="@+id/action_navigation_inicio_to_navigation_perfil"
+            app:destination="@id/navigation_perfil" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_menu"
+        android:name="senati.edu.pe.cavoshux.ui.Menu"
+        android:label="fragment_menu"
+        tools:layout="@layout/fragment_menu" >
+        <action
+            android:id="@+id/action_menu_to_pedidoSeleccionar"
+            app:destination="@id/navigation_pedidoSeleccionar" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_carrito"
+        android:name="senati.edu.pe.cavoshux.ui.Carrito"
+        android:label="fragment_carrito"
+        tools:layout="@layout/fragment_carrito" />
+    <fragment
+        android:id="@+id/navigation_perfil"
+        android:name="senati.edu.pe.cavoshux.ui.Perfil"
+        android:label="fragment_perfil"
+        tools:layout="@layout/fragment_perfil" />
+    <fragment
+        android:id="@+id/navigation_pedidoSeleccionar"
+        android:name="senati.edu.pe.cavoshux.ui.PedidoSeleccionar"
+        android:label="fragment_pedido_seleccionar"
+        tools:layout="@layout/fragment_pedido_seleccionar" >
+        <action
+            android:id="@+id/action_pedidoSeleccionar_to_pedidoPersonalizar"
+            app:destination="@id/navigation_pedidoPersonalizar" />
+    </fragment>
+    <fragment
+        android:id="@+id/navigation_pedidoPersonalizar"
+        android:name="senati.edu.pe.cavoshux.ui.PedidoPersonalizar"
+        android:label="fragment_pedido_personalizar"
+        tools:layout="@layout/fragment_pedido_personalizar" />
+    <fragment
+        android:id="@+id/navigation_password"
+        android:name="senati.edu.pe.cavoshux.ui.Password"
+        android:label="fragment_password"
+        tools:layout="@layout/fragment_password" />
+    <fragment
+        android:id="@+id/navigation_olvidaste"
+        android:name="senati.edu.pe.cavoshux.ui.Olvidaste"
+        android:label="fragment_olvidaste"
+        tools:layout="@layout/fragment_olvidaste" >
+        <action
+            android:id="@+id/action_navigation_olvidaste_to_navigation_verificar"
+            app:destination="@id/navigation_verificar" />
+    </fragment>
+</navigation>
